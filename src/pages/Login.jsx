@@ -30,7 +30,7 @@ export default function Login() {
   return (
     <div className="auth-page">
       <form onSubmit={handleSubmit} className="auth-form">
-        <h2>Login to SWIFTAID</h2>
+        <h2>Login to FLASHAID</h2>
         <input
           type="email"
           name="email"

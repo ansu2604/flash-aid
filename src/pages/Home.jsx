@@ -28,7 +28,7 @@ export default function Home() {
         />
         <div className="hero-overlay">
           <div className="hero-text" style={{ marginBottom: '2rem' }}>
-            <h2>Welcome to SWIFTAID</h2>
+            <h2>Welcome to FLASHAID</h2>
             <p>Your fast and reliable ambulance booking service.</p>
             <Link to="/book" className="book-btn">Book an Ambulance</Link>
 

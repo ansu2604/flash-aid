@@ -53,7 +53,7 @@ export default function Register() {
         createdAt: new Date().toISOString(),
       });
 
-      alert(`Welcome to SWIFTAID, ${formData.name}!`);
+      alert(`Welcome to FLASHAID, ${formData.name}!`);
       navigate('/');
     } catch (error) {
       alert(error.message);

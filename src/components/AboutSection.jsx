@@ -5,9 +5,9 @@ export default function AboutSection() {
   return (
     <section className="about-section">
       <div className="about-card">
-        <h2>About SWIFTAID</h2>
+        <h2>About FLASHAID</h2>
         <p>
-          SWIFTAID is a fast and reliable online ambulance booking service committed to providing
+          FLASHAID is a fast and reliable online ambulance booking service committed to providing
           timely medical transport across Kolkata. We aim to reduce emergency response time by
           making ambulance access as easy as a click.
         </p>

@@ -4,12 +4,12 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDwPHNMZVktaQ8y5IC60mPwLPv4BQlNHpQ",
-  authDomain: "swiftaid-71922.firebaseapp.com",
-  projectId: "swiftaid-71922",
-  storageBucket: "swiftaid-71922.firebasestorage.app",
-  messagingSenderId: "47498923075",
-  appId: "1:47498923075:web:58f503bdf0674329f058f6"
+  apiKey: "AIzaSyDCbmUaLxC0Nj8SxwY0sfkbLccKsMpJUbA",
+  authDomain: "flashaid-f0b3e.firebaseapp.com",
+  projectId: "flashaid-f0b3e",
+  storageBucket: "flashaid-f0b3e.firebasestorage.app",
+  messagingSenderId: "174393259072",
+  appId: "1:174393259072:web:e4f29ae01715914cf9dba5",
 };
 
 // ⚠️  initialize only once

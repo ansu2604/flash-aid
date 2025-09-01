@@ -25,7 +25,7 @@ export default function Navbar() {
 
   return (
     <nav className="navbar">
-      <h1>🚑 SWIFTAID</h1>
+      <h1>🚑 FLASHAID</h1>
       <div className="nav-links">
         <Link to="/">Home</Link>
         <Link to="/book">Book Ambulance</Link>
@@ -41,7 +41,7 @@ export default function Navbar() {
             />
           ) : (
             <div className="avatar-initials">
-              {user.email === "admin@swiftaid.com" ? "🛠️" : userInitials}
+              {user.email === "admin@flashaid.com" ? "🛠️" : userInitials}
             </div>
           )}
           {dropdownOpen && (
@@ -51,7 +51,7 @@ export default function Navbar() {
                   <Link to="/login">Login</Link>
                   <Link to="/register">Register</Link>
                 </>
-              ) : user.email === "admin@swiftaid.com" ? (
+              ) : user.email === "admin@flashaid.com" ? (
                 <>
                   <Link to="/admin-dashboard">Dashboard</Link>
                   <button onClick={logout}>Logout</button>
